@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên hệ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+       <nav>
+            <h1>Thảo Trang</h1>
+            <ul>
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="tac-gia.html">Tác giả</a></li>
+                <li><a href="tac-pham.html">Tác phẩm</a></li>
+                <li><a href="dong-thoi-gian.html">Dòng thời gian</a></li>
+                <li><a href="lien-he.html">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Liên Hệ</h2>
+        <p>Gửi thư hoặc lời nhắn của bạn dành cho tác giả Thảo Trang tại đây.</p>
+        <form id="contactForm">
+            <label for="name">Tên của bạn:</label>
+            <input type="text" id="name" required placeholder="Nhập tên...">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required placeholder="Nhập email...">
+
+            <label for="message">Lời nhắn:</label>
+            <textarea id="message" rows="5" required placeholder="Nhập nội dung tin nhắn..."></textarea>
+
+            <button type="submit">Gửi tin nhắn</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Website người hâm mộ Tác giả Thảo Trang</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
